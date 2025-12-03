@@ -1,8 +1,4 @@
-
-
-
-
-
+When you create a Virtual Private Cloud (VPC) in AWS, you will assign a block of addressing to this VPC called a "CIDR block". "CIDR" is short for Classless Inter-Domain Routing. To understand Classless Inter-Domain Routing, it helps to compare it to the previous system, which was "classful". 
 
 In the early days of IPv4 addressing, publicly routable IP address belonged to one of three classes:
 
