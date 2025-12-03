@@ -1,7 +1,7 @@
 Most IP addresses are public. This means each address is globally unique and discoverable by all devices and networks connected to the Internet. Public IP addresses allow for the global transmission of data from one point to another, and as thus these public IP addresses and their associated network protocols are the most defining features of the Internet.  But not all IP addresses are public. Specific ranges of IP addresses are reserved for private use only.  Private addresses allow networks to use Internet protocols while remaining isolated from the global Internet.
 
 Private IP addresses are defined by Request for Comment (RFC) 1918. ( [https://datatracker.ietf.org/doc/html/rfc1918 Links to an external site.](https://datatracker.ietf.org/doc/html/rfc1918)[Links to an external site.](https://datatracker.ietf.org/doc/html/rfc1918)) The RFC mechanism is used by the Internet Engineering Task Force (IETF) to define network protocols. RFC 1918 is one of the more famous of these definitions.  It spells out very clearly how exactly 3 IP addresses ranges are reserved for private use. These are:
-
+| RFC 1918 Address Ranges |
 | :---: |
 |10.0.0.0/8|
 |172.16.0.0/12|
