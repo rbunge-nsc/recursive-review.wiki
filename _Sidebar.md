@@ -1,5 +1,5 @@
-* [Virtual Private Cloud %28VPC%29] (Virtual-Private-Cloud-%28VPC%29)
-* [Classful vs Classless IP Addressing]([Classful-vs-Classless-IP-Addressing])
+* [Virtual Private Cloud (VPC)] (Virtual-Private-Cloud-%28VPC%29)
+* [Classful vs Classless IP Addressing](Classful-vs-Classless-IP-Addressing)
 * [Private IP Addresses](Private-IP-Addresses)
 * [Subnets](Subnets)
 * [Variable Length Subnets](Variable-Length-Subnets)
