@@ -5,7 +5,7 @@ AWS uses subnets within each [Virtual Private Cloud (VPC)](https://canvas.seattl
 CIDR notation specifies how many bits of a 32-bit IPv4 address describe the network address range. In the example above, for the VPC range if 10.0.0.0/16, 16 bits describe the network. IPv4 uses a standard dotted decimal address format in which each decimal number represents 8 bits. So 10.0.0.0/16 means the first 8 bits - decimal "10" converted to binary, and the second 8 bits - decimal "0" also converted to binary, describe the network. The other 16 bits of the address space are available to describe subnets or endpoints within the network. The subnets in the example above use 24 bits to describe their respective network ranges: binary equivalents of "10", "0", "1" and "10", "0", "2" . That means for each these subnets, only 8 bits of the address space remain for describing endpoints. 8 bits can be arranges in 256 ways. In decimal, the these available numbers are 0 through 255. So for the first example subnet, 10.0.1.0/24 the possible endpoint addresses are 10.0.1.0 through 10.0.1.255. But some of these addresses are reserved by AWS for special purposes:
 
 | Example Reserved IP Addresses | Purpose |
-| : ---: | :---: |
+| :---: | :---: |
 |10.0.1.0 | the network's address|
 |10.0.1.1 | routing|
 |10.0.1.2 | DNS usage|
