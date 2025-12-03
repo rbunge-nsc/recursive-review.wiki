@@ -1,5 +1,6 @@
 #### Overview
 * [Home](Home)
+* [AD Practicum Wiki] https://github.com/SeattleColleges/SeattleColleges-AD-Practicum-Wiki/wiki
 
 #### Networking
 * [Virtual Private Cloud (VPC)](Virtual-Private-Cloud-(VPC))
