@@ -16,6 +16,7 @@
 In the early days of IPv4 addressing, publicly routable IP address belonged to one of three classes:
 
 |Class	|Address Range |
+| :---:| :--- |
 |A	|0.0.0.0 - 127.0.0.255|
 |B	|128.0.0.0 - 191.0.0.255|
 |C	|192.0.0.0 - 223.0.0.255|
