@@ -27,7 +27,7 @@ As the Internet grew in popularity, classful IP addressing posed some problems. 
 To simplify routing tables and to provide more granular choices for host address ranges, classful routing was supplanted by CIDR. CIDR allows any number of network bits from 0 to 32, specified by a "/" in front of the number. The number of host bits is 32 minus the network bits, or 32 - the "/" number. The chart below illustrates what these CIDR numbers do for network sizes, in the size ranges specifically relevant to AWS VPCs.
 
 |CIDR Number	|Network Bits	|Host Bits	|Available Host Addresses per Network|
-| ---: | ---:  | ---: | ---: |
+| :---: | :---:  | :---: | :---: |
 |/16|	16	|16	|65,534|
 |/17|	17|	15|	32,766|
 |/18|	18|	14|	16,382|
