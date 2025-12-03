@@ -19,6 +19,7 @@ The Internet was far smaller during the period of classful addressing (1981-1993
 As the Internet grew in popularity, classful IP addressing posed some problems. For one thing, the number of available host addresses in a classful network is inflexible. Class C networks are too small for many purposes. Class A and B networks may be too large. Also, because many networks needed to aggregate unrelated address spaces to get enough addresses for their hosts, routing tables become overly complicated. With Class A, B, and C networks, subnets were fixed at 8 bits, 16 bits, and 24 bits of network addressing space respectively. This meant the Class A, B, and host address spaces on these networks were set at 24 bits, 16 bit, and 8 bits respectively as well. See the chart below for details on the available host addresses under the classful system.
 
 |Class	|Address Range	|Network Bits	|Host Bits	|Available Host Addresses per Network|
+| :---:| :---: | :---:| :---: | :---:| 
 |A|	0.0.0.0 - 127.0.0.255|	8|	24|	16,777,214|
 |B|	128.0.0.0 - 191.0.0.255	16|	16|	65,534|
 |C|	192.0.0.0 - 223-0.0.255	24|	8|	254|
