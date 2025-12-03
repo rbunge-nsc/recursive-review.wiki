@@ -20,6 +20,7 @@ The computer being used to type this article currently has an IP address of 192.
 192.168.1.8          
 192.168.1.10          
 192.168.1.13    
+
 are all other devices on my local network.   Some of these are WiFi access points. Others are printers, computers, tablets, or smart TVs. They all belong to same shared private address space - 192.168.1.0/24 - but within that private space they all have unique addresses distinguishing one device from another. 
 
 Another critical factor allowing for private IP addresses is the network protocol called Network Address Translation (NAT). NAT lets network packets swap private addresses for public addresses at the edge of a local network.  For example, to post this article to the web, the IP packets I send to the web site will swap their original source address - 192.168.1.9 - for a globally unique address like 96.120.100.181. When the web site send responses back to my computer, it sends it to the destination of 96.120.100.181. That devices translates the global public address back to my local address of 192.168.1.9.  "96.120.100.181" gets you to my local network. "192.168.1.9" gets you to my machine specifically.  (Please note: these addresses change fairly frequently, so if you think you now have a hacking target, do your worst!)
