@@ -1,4 +1,4 @@
-* [Virtual Private Cloud] (Virtual-Private-Cloud)
+* [Virtual Private Cloud](Virtual-Private-Cloud)
 * [Classful vs Classless IP Addressing](Classful-vs-Classless-IP-Addressing)
 * [Private IP Addresses](Private-IP-Addresses)
 * [Subnets](Subnets)
