@@ -3,7 +3,7 @@ When you create a Virtual Private Cloud (VPC) in AWS, you will assign a block of
 In the early days of IPv4 addressing, publicly routable IP address belonged to one of three classes:
 
 |Class	|Address Range |
-| :---:| :--- |
+| :---:| :---: |
 |A	|0.0.0.0 - 127.0.0.255|
 |B	|128.0.0.0 - 191.0.0.255|
 |C	|192.0.0.0 - 223.0.0.255|
@@ -11,6 +11,7 @@ In the early days of IPv4 addressing, publicly routable IP address belonged to o
 The Internet was far smaller during the period of classful addressing (1981-1993) so the routers connecting the Internet had fewer addresses to choose from. Also, networking equipment - like all computing equipment - was far slower in that era, so anything that could speed processing time was an advantage. With classful IP addressing, it was possible to determine address class by just examining the first few leading bits of each address. (To see this better, convert the decimal numbers to binary with a programming calculator). 
 
 |Class|	Address Range|	Leading Bits|
+| :---:| :---: | :---:| 
 |A|	0.0.0.0 - 127.0.0.255|	0|
 |B|	128.0.0.0 - 191.0.0.255|	10|
 |C|	192.0.0.0 - 223-0.0.255|	110|
