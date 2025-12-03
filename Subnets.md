@@ -12,4 +12,4 @@ CIDR notation specifies how many bits of a 32-bit IPv4 address describe the netw
 |10.0.1.3 | future use|
 |10.0.1.255 | IP broadcast address|
 
-So a subnet like 10.0.1.0/24 allows for 251 different IP endpoints. To put more than this amount of IP endpoints into the same subnet, a larger CIDR number can be selected. So within the 10.0.0.0/16 VPC address range, a subnet like 10.0.3.0/22 could accommodate up to 1019 IP endpoints. AWS subnets can range is size from /16 (65,531 endpoints)  to /28 (11 endpoints).
+So a subnet like 10.0.1.0/24 allows for 251 different IP endpoints. To put more than this amount of IP endpoints into the same subnet, a larger CIDR number can be selected. So within the 10.0.0.0/16 VPC address range, a subnet like 10.0.3.0/22 could accommodate up to 1019 IP endpoints. AWS subnets can range in size from /16 (65,531 endpoints)  to /28 (11 endpoints).
