@@ -35,11 +35,11 @@ To simplify routing tables and to provide more granular choices for host address
 |/20|	20|	12|	4,094|
 |/21|	21|	11|	2,046|
 |/22|	22|	10|	1,022|
-|/23|	23|	|9|	510|
-|/24|	24|	|8|	254|
-|/25|	25|	|7|	126|
-|/26|	26|	|6|	62|
-|/27|	27|	|5|	30|
-|/28|	28|	|4|    14|
+|/23|	23|	9|	510|
+|/24|	24|	8|	254|
+|/25|	25|	7|	126|
+|/26|	26|	6|	62|
+|/27|	27|	5|	30|
+|/28|	28|	4|    14|
 
 To sum up, AWS uses CIDR addresses because this system has been in majority use for almost 30 years now. The AWS use of CIDR blocks is to be expected. However, the historical perspective above does give some insight into how CIDR came to be needed in the first place. Also, the chart just above gives a handy guide to sizing your AWS VPCs and subnets to match the number of virtual machines and other IP-based resources you really intend to operate.
