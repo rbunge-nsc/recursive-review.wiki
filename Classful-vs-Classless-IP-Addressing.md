@@ -50,4 +50,4 @@ CIDR Number	Network Bits	Host Bits	Available Host Addresses per Network
 /27	27	5	30
 /28	28	4	14
 
-To sum up, AWS uses CIDR addresses because this system has been in majority use for almost 30 now. The AWS use of CIDR blocks is to be expected. However, the historical perspective above does give some insight into how CIDR came to be needed in the first place. Also, the chart just above gives a handy guide to sizing your AWS VPCs and subnets to match the number of virtual machines and other IP-based resources you really intend to operate.
+To sum up, AWS uses CIDR addresses because this system has been in majority use for almost 30 years now. The AWS use of CIDR blocks is to be expected. However, the historical perspective above does give some insight into how CIDR came to be needed in the first place. Also, the chart just above gives a handy guide to sizing your AWS VPCs and subnets to match the number of virtual machines and other IP-based resources you really intend to operate.
