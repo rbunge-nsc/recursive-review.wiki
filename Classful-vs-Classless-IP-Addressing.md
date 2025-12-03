@@ -26,19 +26,20 @@ As the Internet grew in popularity, classful IP addressing posed some problems. 
 
 To simplify routing tables and to provide more granular choices for host address ranges, classful routing was supplanted by CIDR. CIDR allows any number of network bits from 0 to 32, specified by a "/" in front of the number. The number of host bits is 32 minus the network bits, or 32 - the "/" number. The chart below illustrates what these CIDR numbers do for network sizes, in the size ranges specifically relevant to AWS VPCs.
 
-CIDR Number	Network Bits	Host Bits	Available Host Addresses per Network
-/16	16	16	65,534
-/17	17	15	32,766
-/18	18	14	16,382
-/19	19	13	8,190
-/20	20	12	4,094
-/21	21	11	2,046
-/22	22	10	1,022
-/23	23	9	510
-/24	24	8	254
-/25	25	7	126
-/26	26	6	62
-/27	27	5	30
-/28	28	4	14
+|CIDR Number	|Network Bits	|Host Bits	|Available Host Addresses per Network|
+| ---: | ---:  | ---: | ---: |
+|/16|	16	|16	|65,534|
+|/17|	17|	15|	32,766|
+|/18|	18|	14|	16,382|
+|/19|	19|	13|	8,190|
+|/20|	20|	12|	4,094|
+|/21|	21|	11|	2,046|
+|/22|	22|	10|	1,022|
+|/23|	23|	|9|	510|
+|/24|	24|	|8|	254|
+|/25|	25|	|7|	126|
+|/26|	26|	|6|	62|
+|/27|	27|	|5|	30|
+|/28|	28|	|4|    14|
 
 To sum up, AWS uses CIDR addresses because this system has been in majority use for almost 30 years now. The AWS use of CIDR blocks is to be expected. However, the historical perspective above does give some insight into how CIDR came to be needed in the first place. Also, the chart just above gives a handy guide to sizing your AWS VPCs and subnets to match the number of virtual machines and other IP-based resources you really intend to operate.
