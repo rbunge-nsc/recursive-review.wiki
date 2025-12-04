@@ -6,7 +6,7 @@
 
  
 
-Four Types of Ethical Theories
+### Four Types of Ethical Theories
 Many authors down through the centuries have written on ethics, but to keep things relatively simple for our purposes, we will begin by grouping these theories into four major types. These types are: 1) virtue ethics, 2) deontology, 3) consequentialism, 4) discourse ethics.
 
 ### Virtue Ethics
