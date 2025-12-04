@@ -1,5 +1,5 @@
 Information security is part of the broader practice of risk management.
- A comprehensive treatment of risk management can be found at sources like this: [NIST Risk Management Framework](https://csrc.nist.gov/projects/risk-management/about-rmf) The goal here is to provide a quick, informal overview. A few years ago I adapted deeper references into a formula for use in introductory courses:
+ A comprehensive treatment of risk management can be found at sources like this: [NIST Risk Management Framework](https://csrc.nist.gov/projects/risk-management/about-rmf) The goal here is to provide a quick, informal overview. A few years ago I adapted deeper references like NIST into a formula for use in introductory courses:
 
 **Risk = Threats x Vulnerability x Assets**
 
