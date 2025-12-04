@@ -1,5 +1,5 @@
 
-Overview of Ethics 
+### Overview of Ethics 
 "Ethics" is generally the philosophy of right and wrong behavior. Every profession has standards of acceptable and unacceptable behavior. Whatever profession you enter, it is advisable to familiarize yourself with the code of ethics common to that profession. But beyond practical issues of getting and keeping a job, avoiding lawsuits, being well-regarded by colleagues and such, are there any deeper reasons why one course of action should be preferred over another?  Such questions are especially pertinent when disruptive new technologies like generative artificial intelligence enter the scene, technologies for which clear boundaries of acceptable use are not subject to any prior consensus. Given such absolutely innovative and emergent technologies, what is the "right" and the "wrong" approach?
 
 [https://www.merriam-webster.com/dictionary/ethics](https://www.merriam-webster.com/dictionary/ethics)
