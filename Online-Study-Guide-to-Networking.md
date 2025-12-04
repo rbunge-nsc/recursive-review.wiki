@@ -1,3 +1,3 @@
 I used to teach a lot of IT networking courses. (Still do, occasionally). Back in those days I created a Google Sites study guide with a lot of basic IT networking vocabulary. The format is not as nice as it once was (Google made some changes), but the content is still valid. For what it's worth, here it all is:
 
-[https://sites.google.com/site/netsecnotes/study-guides/basic-networkingLinks to an external site.](https://sites.google.com/site/netsecnotes/study-guides/basic-networking)
+[https://sites.google.com/site/netsecnotes/study-guides/basic-networking](https://sites.google.com/site/netsecnotes/study-guides/basic-networking)
