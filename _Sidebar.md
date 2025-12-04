@@ -6,6 +6,7 @@
 * [Information Security and Risk Management](Information-Security-and-Risk-Management) 
 * [Ethics: Core Concepts and Perspectives](Ethics%3A-Core-Concepts-and-Perspectives)
 * [Information Security and the Problem of Evil](Information-Security-and-the-Problem-of-Evil)
+* [IT Security Quick Reference](https://sites.google.com/site/netsecnotes/study-guides/basic-security)
 
 #### Networking
 * [Virtual Private Cloud (VPC)](Virtual-Private-Cloud-(VPC))
