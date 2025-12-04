@@ -3,7 +3,7 @@
 * [AD Practicum Wiki](https://github.com/SeattleColleges/SeattleColleges-AD-Practicum-Wiki/wiki)
 
 #### Ethics, Security, and Governance
-
+* [Information Security and Risk Management](Information-Security-and-Risk-Management) 
 
 #### Networking
 * [Virtual Private Cloud (VPC)](Virtual-Private-Cloud-(VPC))
