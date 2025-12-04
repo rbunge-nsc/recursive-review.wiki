@@ -4,6 +4,7 @@
 
 #### Ethics, Security, and Governance
 * [Information Security and Risk Management](Information-Security-and-Risk-Management) 
+* [Ethics: Core Concepts and Perspectives](Ethics:-Core-Concepts-and-Perspectives)
 
 #### Networking
 * [Virtual Private Cloud (VPC)](Virtual-Private-Cloud-(VPC))
