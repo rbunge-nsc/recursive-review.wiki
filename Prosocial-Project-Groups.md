@@ -2,6 +2,7 @@ A good way to understand what a prosocial project group would be like is to refl
 
 **Prosocial Core Design Principles**
 1. Shared identity and purpose
+
 In the non-prosocial group, everyone is doing their own things. There is no agreement on goals and processes. Group success, as such, does not really matter. No one cares much if the group works, as long as they get theirs. 
 
 1. Equitable distribution of contributions and benefits
