@@ -30,6 +30,9 @@ The perspective above is informed by a lot of process philosophy, world history,
 
 **References**
 
+McGilchrist, I. (2019). __The Master and His Emissary: the Divided Brain and the Making of the Western World__. Yale University Press.
+   Note: The McGilchrist book provides a deep psychological treatment of the relationship between language and experience. 
+
 Rifkind, G., & Picco, G. (2013). _The Fog of Peace_. Bloomsbury Publishing.
 
 Tzu, S. (1971). _Sun Tzu: The Art of War_. Oxford University Press.
