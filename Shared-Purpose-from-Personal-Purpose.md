@@ -13,7 +13,7 @@ One process that has proven effective for personal values clarification in multi
 * What does the world need? 
 * What can I get paid for?
 
-The Ikigai questions focus on personal values, but they can certain also apply to how each person relates to a larger workgroup. For example:
+The Ikigai questions focus on personal values, but they can certainly also apply to how each person relates to a larger workgroup. For example:
 
 * Do I love the way this group is going? Why or why not?
 * How can my skills contribute to the success of this group?
