@@ -6,7 +6,7 @@ Is the idea of "your most authentic self" new for you? Spiritual and psychologic
 
 ### Ikigai
 
-One process that has proven effective for personal values clarification in multicultural contexts is Ikigai. Ikigai originated about 1,000 years ago in Heian Japan, but in recent years is practiced all over the world. The world "Ikigai" comes from two Japanese root words that roughly translate as "life" "purpose". Many people have adapted Ikigai into complex diagrams with many questions. My preference to go with a very lean version. The lean version requires the each person ask for core questions about purpose, goals and values:
+One process that has proven effective for personal values clarification in multicultural contexts is Ikigai. Ikigai originated about 1,000 years ago in Heian Japan, but in recent years is practiced all over the world. The world "Ikigai" comes from two Japanese root words that roughly translate as "life" "purpose". Many people have adapted Ikigai into complex diagrams with many questions. My preference to go with a very lean version. The lean version requires the each person ask four core questions about purpose, goals and values:
 
 * What do I love?
 * What am I good at?
