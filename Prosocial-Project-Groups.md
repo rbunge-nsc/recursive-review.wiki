@@ -7,7 +7,7 @@ In the non-prosocial group, everyone is doing their own things. There is no agre
 
 2. **Equitable distribution of contributions and benefits**
 
-In the non-prosocial group, some members to the bulk of the work. Others just coast. Also, some members claim all the glory for work that really came through the team.  
+In the non-prosocial group, some members do the bulk of the work. Others just coast. Also, some members claim all the glory for work that really came through the team.  
 
 3. **Fair and inclusive decision making**
 
