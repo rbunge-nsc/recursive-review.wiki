@@ -30,18 +30,19 @@ The perspective above is informed by a lot of process philosophy, world history,
 
 ### References
 
-McGilchrist, I. (2019). _The Master and His Emissary: the Divided Brain and the Making of the Western World_. Yale University Press.*
+[Ethics: Core Concepts and Perspectives](Ethics%3A-Core-Concepts-and-Perspectives)*
+
+McGilchrist, I. (2019). _The Master and His Emissary: the Divided Brain and the Making of the Western World_. Yale University Press.**
 
 Rifkind, G., & Picco, G. (2013). _The Fog of Peace_. Bloomsbury Publishing.
 
 Tzu, S. (1971). _Sun Tzu: The Art of War_. Oxford University Press.
 
-[Ethics: Core Concepts and Perspectives](Ethics%3A-Core-Concepts-and-Perspectives)**
+\* The entry on "Discourse Ethics" in this article refers to the dialogical social values process of philosopher Jürgen Habermas. That approach is a generally good fit with the conflict resolution framework outlined here. 
 
-\* The McGilchrist book provides a deep psychological treatment of the relationship between language and experience. 
+\*\* The McGilchrist book provides a deep psychological treatment of the relationship between language and experience. 
 
-\*\* The entry on "Discourse Ethics" in this article refers to the dialogical social values process of philosopher Jürgen Habermas. That approach is a generally good fit with the conflict resolution framework outlined here. 
-‌
+
 
 ‌
 
