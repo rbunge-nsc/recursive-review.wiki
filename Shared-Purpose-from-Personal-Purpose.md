@@ -25,4 +25,5 @@ If you get a strong "no" on any of the Ikigai questions as they apply to your wo
 ### References
 
 [Ikigai+](https://lpi-projects.webflow.io/ikigai-exclusive-access)
+
 [Chaos Compass: Career Navigation for Turbulent Times](https://medium.com/@rbunge670/chaos-compass-career-navigation-for-turbulent-times-ddadf8cf5d75)
