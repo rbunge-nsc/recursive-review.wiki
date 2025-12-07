@@ -19,7 +19,7 @@ In the non-prosocial group, agreements get made, but there is no accountability.
 
 5. **Graduated responding to helpful and unhelpful behavior**
 
-In the non-prosocial group, problems between members fester, until there is a major blow-up. The first sign of trouble is when some of the group members approach a supervisor demanding that one of the other group members be "fired" from the group. People stuff they feelings along the way, grit their teeth, and just hope the problems will somehow go away. When the problems get worse, instead of better, the only apparent solution is just to break up the group. 
+In the non-prosocial group, problems between members fester, until there is a major blow-up. The first sign of trouble is when some of the group members approach a supervisor demanding that one of the other group members be "fired" from the group. People stuff their feelings along the way, grit their teeth, and just hope the problems will somehow go away. When the problems get worse, instead of better, the only apparent solution is just to break up the group. 
 
 6. **Fast and fair conflict resolution**
 
