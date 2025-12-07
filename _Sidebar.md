@@ -20,5 +20,6 @@
 * [Prosocial](Prosocial)
     * [Prosocial Project Groups](Prosocial-Project-Groups)
     * [Shared Purpose from Personal Purpose](Shared-Purpose-from-Personal-Purpose)
+    * [Sociocracy for Decision Support](Sociocracy-for-Decision-Support)
     * [A Metatheory of Conflict Resolution](A-Metatheory-of-Conflict-Resolution)
 
