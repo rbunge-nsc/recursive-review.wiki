@@ -19,5 +19,5 @@
 #### Social Theory
 * [Prosocial](Prosocial)
     * [Prosocial Project Groups](Prosocial-Project-Groups)
-    * [Shared Purpose from Personal Purpose]([Shared-Purpose-from-Personal-Purpose)
+    * [Shared Purpose from Personal Purpose](Shared-Purpose-from-Personal-Purpose)
 
