@@ -2,7 +2,7 @@ This will be extremely schematic. Full treatment of the ideas below would requir
 
 **Step 0: Practice Ikigai**
 
-That's so you can "come as you are" to the conflict situation be clear about what your own goals and values are.
+That's so you can "come as you are" to the conflict situation and be clear about what your own goals and values are.
 
 **Step 1: Find the Experiences Beneath Your Words**
 
