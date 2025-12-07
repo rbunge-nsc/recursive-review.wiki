@@ -20,4 +20,5 @@
 * [Prosocial](Prosocial)
     * [Prosocial Project Groups](Prosocial-Project-Groups)
     * [Shared Purpose from Personal Purpose](Shared-Purpose-from-Personal-Purpose)
+    * [A Metatheory of Conflict Resolution](A-Metatheory-of-Conflict-Resolution)
 
