@@ -1,4 +1,4 @@
-A good way to understand what a prosocial project group would be like is to reflect on what happens if a group does the opposite of the prosocial core design principles. Most of us have been in such non-prosocial project groups more often than we might have liked!
+A good way to understand what a [prosocial](https://github.com/rbunge-nsc/recursive-review/wiki/Prosocial) project group would be like is to reflect on what happens if a group does the opposite of the prosocial core design principles. Most of us have been in such non-prosocial project groups more often than we might have liked!
 
 **Prosocial Core Design Principles**
 1. **Shared identity and purpose**
