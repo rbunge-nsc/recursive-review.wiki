@@ -32,7 +32,7 @@ The perspective above is informed by a lot of process philosophy, world history,
 
 McGilchrist, I. (2019). _The Master and His Emissary: the Divided Brain and the Making of the Western World_. Yale University Press.
 
-   Note: The McGilchrist book provides a deep psychological treatment of the relationship between language and experience. 
+    Note: The McGilchrist book provides a deep psychological treatment of the relationship between language and experience. 
 
 Rifkind, G., & Picco, G. (2013). _The Fog of Peace_. Bloomsbury Publishing.
 
