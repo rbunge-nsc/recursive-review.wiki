@@ -30,3 +30,11 @@ The perspective above is informed by a lot of process philosophy, world history,
 
 **References**
 
+Rifkind, G., & Picco, G. (2013). _The Fog of Peace_. Bloomsbury Publishing.
+
+Tzu, S. (1971). _Sun Tzu: The Art of War_. Oxford University Press.
+
+‌
+
+‌
+
