@@ -22,3 +22,7 @@ The Ikigai questions focus on personal values, but they can certainly also apply
 
 If you get a strong "no" on any of the Ikigai questions as they apply to your workgroup role, it's time to take a step back and work on your relationship to the group first! You will never be able to "come as you are" if the workgroup fails to meet your personal needs on a fundamental level. 
 
+### References
+
+[Ikigai+](https://lpi-projects.webflow.io/ikigai-exclusive-access)
+[Chaos Compass: Career Navigation for Turbulent Times](https://medium.com/@rbunge670/chaos-compass-career-navigation-for-turbulent-times-ddadf8cf5d75)
