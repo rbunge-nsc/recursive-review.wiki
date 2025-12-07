@@ -28,7 +28,7 @@ Circle back to Step 0 and go through the whole process again. And again. And aga
 
 The perspective above is informed by a lot of process philosophy, world history, interdisciplinary studies, and a fair amount of screwing it all up in practice and learning everything the hard way. Honestly, you may as well just jump into the practice! If human life had strict prerequisites, none of us would have gained admission to the program. 
 
-**References**
+### References
 
 McGilchrist, I. (2019). _The Master and His Emissary: the Divided Brain and the Making of the Western World_. Yale University Press. *
 
