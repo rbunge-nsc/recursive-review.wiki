@@ -15,7 +15,7 @@ In the non-prosocial group, one or more members are the boss. Others have no rol
 
 4. **Monitoring agreed behaviors**
 
-In the non-prosocial group, agreements get made, but there is no accountability. No tracks meeting attendance, sprint performance, turnins, deadlines, milestones, check-ins, message response times, or any other behavioral commitment. 
+In the non-prosocial group, agreements get made, but there is no accountability. No one tracks meeting attendance, sprint performance, turnins, deadlines, milestones, check-ins, message response times, or any other behavioral commitment. 
 
 5. **Graduated responding to helpful and unhelpful behavior**
 
