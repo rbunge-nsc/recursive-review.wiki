@@ -36,7 +36,7 @@ Rifkind, G., & Picco, G. (2013). _The Fog of Peace_. Bloomsbury Publishing.
 
 Tzu, S. (1971). _Sun Tzu: The Art of War_. Oxford University Press.
 
-* The McGilchrist book provides a deep psychological treatment of the relationship between language and experience. 
+\* The McGilchrist book provides a deep psychological treatment of the relationship between language and experience. 
 
 
 ‌
