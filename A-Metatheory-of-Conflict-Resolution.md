@@ -30,7 +30,7 @@ The perspective above is informed by a lot of process philosophy, world history,
 
 ### References
 
-McGilchrist, I. (2019). _The Master and His Emissary: the Divided Brain and the Making of the Western World_. Yale University Press. *
+McGilchrist, I. (2019). _The Master and His Emissary: the Divided Brain and the Making of the Western World_. Yale University Press.*
 
 Rifkind, G., & Picco, G. (2013). _The Fog of Peace_. Bloomsbury Publishing.
 
