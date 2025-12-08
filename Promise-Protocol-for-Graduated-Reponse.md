@@ -14,20 +14,20 @@ Here’s a simple, Promise Protocol-inspired model for applying Prosocial Core D
 **Core Idea**
 Combine Promise Protocol’s clarity and accountability with graduated consequences for unhelpful behaviors. The goal: start mild, escalate only as needed, while maintaining trust and fairness.
 
-Model: “Promise Accountability Ladder”
+**Model: “Promise Accountability Ladder”**
 
-1. Explicit Promises
+**1. Explicit Promises**
 
 Members make clear, observable commitments (same as Principle #4).
 Each promise is logged in a shared visibility system (dashboard or ledger).
 
-2. Detection of Deviations
+**2. Detection of Deviations**
 
 When a promise is missed or behavior deviates:
 * First response is supportive: Assume good intent, ask what happened.
 * Use non-punitive language: “I noticed X wasn’t completed—need help?”
 
-3. Graduated Response Levels
+**3. Graduated Response Levels**
 
 Level 1: Gentle Reminder
 
@@ -53,13 +53,13 @@ Level 5: Removal or Redefinition
 
 * If repeated breaches persist, redefine role or exit process.
 
-4. Transparency & Fairness
+**4. Transparency & Fairness**
 
 * Document each step in the shared system.
 * Ensure everyone knows the ladder upfront.
 * Apply consistently, with empathy and proportionality.
 
-5. Renewal & Learning
+**5. Renewal & Learning**
 
 After resolution, invite reflection:
 * What worked?
