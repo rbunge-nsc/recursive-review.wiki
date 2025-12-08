@@ -3,7 +3,7 @@ One more time, here is Copilot applying Promise Protocol to another one of the P
 
 **Prompt:**
 
-Suggest a simple model for applying a Promise Protocol-inspired workflow to Prosocial Core Design Principle #5, **Graduated Responses: Consequences for unhelpful behaviors escalate from mild (peer pressure) to more severe, promoting helpfulness**.
+Suggest a simple model for applying a Promise Protocol-inspired workflow to **Prosocial Core Design Principle #5, Graduated Responses: Consequences for unhelpful behaviors escalate from mild (peer pressure) to more severe, promoting helpfulness**.
  
 
 https://www.promise.foundation/
