@@ -36,6 +36,7 @@ Members check the dashboard regularly.
 Deviations are detected when:
 * A promise is overdue
 * A behavior is reported as incomplete
+
 Encourage non-punitive feedback: “I noticed X wasn’t updated—need support?”
 
 4. Feedback & Renewal
