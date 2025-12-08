@@ -22,7 +22,7 @@ Empathy does not imply agreement. It means grasping the worldview expressed by s
 
 **Step 5: Recursive Grounding**
 
-Circle back to Step 0 and go through the whole process again. And again. And again ... How can that help? Because now when you revisit personal Ikigai, different voices will be ringing in your ears. Different options may now appear on the table. You may have a new perspective on what the world needs, what you are really good at, and what sorts of alternative compensation strategies may be available to both you and your team members.  Your life experience now includes new meaningful encounters with others whose life experiences are quite different from your own. Your world therefore just got that much bigger. Now when you reenter conflict resolution again, you will have a clearer idea what what cards you might usefully play and which buttons you absolutely should not push. 
+Circle back to Step 0 and go through the whole process again. And again. And again ... How can that help? Because now when you revisit personal Ikigai, different voices will be ringing in your ears. Different options may now appear on the table. You may have a new perspective on what the world needs, what you are really good at, and what sorts of alternative compensation strategies may be available to both you and your team members.  Your life experience now includes new meaningful encounters with others whose life experiences are quite different from your own. Your world therefore just got that much bigger. Now when you reenter conflict resolution again, you will have a clearer idea what cards you might usefully play and which buttons you absolutely should not push. 
 
 **Summary**
 
