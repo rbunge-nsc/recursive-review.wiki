@@ -2,6 +2,7 @@
 One more time, here is Copilot applying Promise Protocol to another one of the Prosocial Core Design Principles. The irony of this, of course, is Promise Protocol is being drafted to help humans manage agentic AI. Here we have a case of AI suggesting how humans might manage themselves and their relationships in a human group! Are you comfortable with that? Please understand - this document is not advocating that you literally follow Copilot's suggestions and do everything it says to do! Please be a human-in-the-loop! What do you think about all these ideas? Is Copilot being a bit too ... mechanical? Can you think of a different process that would be more responsive to your and others' personal requirements?
 
 **Prompt:**
+
 Suggest a simple model for applying a Promise Protocol-inspired workflow to Prosocial Core Design Principle #5, **Graduated Responses: Consequences for unhelpful behaviors escalate from mild (peer pressure) to more severe, promoting helpfulness**.
  
 
@@ -29,18 +30,27 @@ When a promise is missed or behavior deviates:
 3. Graduated Response Levels
 
 Level 1: Gentle Reminder
+
 * Private or public nudge.
 * Reinforce shared purpose and norms.
+
 Level 2: Peer Accountability
+
 * Group discussion in a meeting.
 * Explore barriers, offer help.
+
 Level 3: Formal Recommitment
+
 * Member renews promise with clearer terms.
 * May include a small consequence (e.g., reduced privileges until fulfilled).
+
 Level 4: Escalated Action
+
 * Involve leadership or governance.
 * Consequences proportional to impact (e.g., temporary suspension from decision-making).
+
 Level 5: Removal or Redefinition
+
 * If repeated breaches persist, redefine role or exit process.
 
 4. Transparency & Fairness
