@@ -24,6 +24,11 @@ If you get a strong "no" on any of the Ikigai questions as they apply to your wo
 
 ### References
 
+[Chaos Compass: Career Navigation for Turbulent Times](https://medium.com/@rbunge670/chaos-compass-career-navigation-for-turbulent-times-ddadf8cf5d75)
+
 [Ikigai+](https://lpi-projects.webflow.io/ikigai-exclusive-access)
 
-[Chaos Compass: Career Navigation for Turbulent Times](https://medium.com/@rbunge670/chaos-compass-career-navigation-for-turbulent-times-ddadf8cf5d75)
+[Intentional Society](https://www.intentionalsociety.org/)*
+
+*\ Intentional Society is an online practice group that supports showing up fully in a group while exploring the authentic self. I have practiced with group off and on for over two years and a lot of feeling-level understanding of what it's like to either show up or not show up in a group is based on that experience. 
+
