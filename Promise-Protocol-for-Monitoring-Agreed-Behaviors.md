@@ -14,6 +14,7 @@ The Promise Protocol emphasizes clear commitments, transparency, and accountabil
 **Proposed Model: “Observable Promises Loop”**
 
 1. Define Observable Promises
+
 Each member makes explicit promises about behaviors aligned with group norms.
 Promises should be:
 * Specific (e.g., “I will submit weekly progress updates by Friday”)
@@ -21,6 +22,7 @@ Promises should be:
 * Measurable (so others can verify)
 
 2. Shared Visibility
+
 Use a shared dashboard or log (digital or physical) where all promises are posted.
 Each promise includes:
 * Who made it
@@ -29,6 +31,7 @@ Each promise includes:
 * Status (Pending / Completed / Missed)
 
 3. Monitoring via Peer Observation
+
 Members check the dashboard regularly.
 Deviations are detected when:
 * A promise is overdue
@@ -36,12 +39,14 @@ Deviations are detected when:
 Encourage non-punitive feedback: “I noticed X wasn’t updated—need support?”
 
 4. Feedback & Renewal
+
 At agreed intervals (weekly or monthly):
 * Review fulfilled and missed promises.
 * Discuss patterns and barriers.
 * Renew or adjust commitments collaboratively.
 
 5. Lightweight Accountability
+
 If deviations occur:
 * Member acknowledges and explains.
 * Group offers support or adjusts expectations.
