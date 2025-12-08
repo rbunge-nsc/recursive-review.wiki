@@ -52,8 +52,8 @@ Example:
 “I Will complete my first coding project this semester.”
 
 **Why It Works**
-•	Psychological shift: Moves fear from unconscious influence to conscious ownership.
-•	Identity transformation: Fear becomes a temporary story, not a permanent truth.
-•	Empowerment: Courage is framed as an active choice, linked to concrete action.
+*	Psychological shift: Moves fear from unconscious influence to conscious ownership.
+*	Identity transformation: Fear becomes a temporary story, not a permanent truth.
+*	Empowerment: Courage is framed as an active choice, linked to concrete action.
 
 
