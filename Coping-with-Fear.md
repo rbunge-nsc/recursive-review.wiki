@@ -7,8 +7,7 @@ Software development in Seattle occurs in a complex, multicultural environment i
 
 One of my collaborative partners, John Jones of World Systems Solutions, has written an entire book titled _A World Without Fear_. John has kindly provided a free pdf version of that book for our use here. (See link below in the references). An important technique described in that book is to identify with your feelings of fear. This exercise can be labelled "I am my fear" Below is a Copilot summary of the "I am my fear" technique for identifying and overcoming personal fears.
 
-**Copilot: **
-
+**Copilot:**
 The technique “I am my fear” from A World Without Fear (Recast Edition) is a core practice for transforming fear into courage. Here’s a focused summary:
 
 **Purpose**
