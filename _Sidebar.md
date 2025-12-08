@@ -22,5 +22,6 @@
     * [Shared Purpose from Personal Purpose](Shared-Purpose-from-Personal-Purpose)
     * [Sociocracy for Decision Support](Sociocracy-for-Decision-Support)
     * [Promise Protocol for Monitoring Agreed Behaviors](Promise-Protocol-for-Monitoring-Agreed-Behaviors)
+    * [Promise Protocol for Graduated Response](Promise-Protocol-for-Graduated-Response)
     * [A Metatheory of Conflict Resolution](A-Metatheory-of-Conflict-Resolution)
 
