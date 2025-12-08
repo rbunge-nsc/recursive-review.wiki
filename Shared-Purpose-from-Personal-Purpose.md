@@ -30,5 +30,5 @@ If you get a strong "no" on any of the Ikigai questions as they apply to your wo
 
 [Intentional Society](https://www.intentionalsociety.org/)*
 
-*\ Intentional Society is an online practice group that supports showing up fully in a group while exploring the authentic self. I have practiced with group off and on for over two years and a lot of feeling-level understanding of what it's like to either show up or not show up in a group is based on that experience. 
+\* Intentional Society is an online practice group that supports showing up fully in a group while exploring the authentic self. I have practiced with group off and on for over two years and a lot of feeling-level understanding of what it's like to either show up or not show up in a group is based on that experience. 
 
