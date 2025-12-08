@@ -2,7 +2,7 @@
 One of my international associates has drafted a proposed "Promise Protocol". The ultimate aim of Promise Protocol is guardrails and governance for agentic AI. But we humans are agentic too! (Or at least, we should be ... ). What about using Promise Protocol to devise a simple process for keeping team projects accountable and on-track? I put the question to Copilot to see what at least a rough draft of that idea might look like. Copilot did pretty well with that task, so the full session is shared below. Can you improve on Copilot's proposed approach? Do you see anything in Promise Protocol that Copilot may be missing?
 
 **Prompt:** 
-Suggest a simple model for applying a Promise Protocol-inspired workflow to Prosocial Core Design Principle #4, Monitoring Behaviors: **Members can observe agreed-upon behaviors and detect deviations**. 
+Suggest a simple model for applying a Promise Protocol-inspired workflow to **Prosocial Core Design Principle #4, Monitoring Behaviors: Members can observe agreed-upon behaviors and detect deviations**. 
 
 https://www.promise.foundation/
 
