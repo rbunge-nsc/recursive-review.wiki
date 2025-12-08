@@ -94,6 +94,10 @@ ________________________________________
 Asking “Who am I?” or “Who is it that fears?” to dissolve false identities and uncover deeper truth.
 Similarity: The book’s question “Who is it that thought/felt this—and why?” echoes this inquiry.
 
+### References:
+
+[A_World_Without_Fear_Recast.pdf](https://github.com/user-attachments/files/24031124/A_World_Without_Fear_Recast.pdf)
+
 
 
 
