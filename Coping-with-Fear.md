@@ -20,15 +20,17 @@ Fear often operates invisibly, shaping decisions and behaviors without being ack
 
 Write or speak:
 “I am my fear that…” or “I am my fear of…”
+
 Example:
-o	Student: “I am my fear that I will never belong.”
-o	Faculty: “I am my fear of being irrelevant.”
+* Student: “I am my fear that I will never belong.”
+* Faculty: “I am my fear of being irrelevant.”
 
 2.	Interrogate Its Origin
 
 Ask:
 “Who is it that thought/felt this—and why?”
 This reveals that fear is often inherited or contextual, not an eternal truth.
+
 Example:
 “It is the voice of a past rejection that still echoes.”
 
@@ -36,9 +38,11 @@ Example:
 
 Transform the statement:
 “I am my courage to…”
+
 Example:
-o	“I am my courage to belong by contributing.”
-o	“I am my courage to make relevance through innovation.”
+* “I am my courage to belong by contributing.”
+* “I am my courage to make relevance through innovation.”
+
 4.	Declare Action
 
 Add a commitment:
