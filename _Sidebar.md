@@ -20,7 +20,7 @@
 * [Prosocial](Prosocial)
     * [Prosocial Project Groups](Prosocial-Project-Groups)
     * [Shared Purpose from Personal Purpose](Shared-Purpose-from-Personal-Purpose)
-    -- [Coping with Fear](https://github.com/rbunge-nsc/recursive-review/wiki/Coping-with-Fear)
+     * [Coping with Fear](https://github.com/rbunge-nsc/recursive-review/wiki/Coping-with-Fear)
     * [Sociocracy for Decision Support](Sociocracy-for-Decision-Support)
     * [Promise Protocol for Monitoring Agreed Behaviors](Promise-Protocol-for-Monitoring-Agreed-Behaviors)
     * [Promise Protocol for Graduated Response](Promise-Protocol-for-Graduated-Response)
