@@ -6,7 +6,7 @@ That's so you can "come as you are" to the conflict situation and be clear about
 
 **Step 1: Find the Experiences Beneath Your Words**
 
-When words come out of your mouth (or pop into your head), where did those ideas come from? What life experiences got you seeing the world the way you see it? There is no shame in learning more about how you got to be the way you are. But understanding where you, yourself, are coming from will help a lot when it comes time to try to understand where other people are coming from.
+When words come out of your mouth (or pop into your head), where did those ideas come from? What life experiences got you seeing the world the way you see it? There is no shame in learning more about how you got to be the way you are. And understanding where you, yourself, are coming from will help a lot when it comes time to try to understand where other people are coming from.
 
 **Step 2: Clarify Your Worldview**
 
