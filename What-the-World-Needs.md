@@ -1,4 +1,4 @@
-This section is for "big picture" ideas in relation to the [Ikigai](https://github.com/rbunge-nsc/recursive-review/wiki/Shared-Purpose-from-Personal-Purpose) questions, "what does the world need?". This wiki will take no firm position on what the world needs. Instead, it present a variety of perspectives and invite readers to form their own opinions on what the world needs. 
+This section is for "big picture" ideas in relation to the [Ikigai](https://github.com/rbunge-nsc/recursive-review/wiki/Shared-Purpose-from-Personal-Purpose) question, "what does the world need?". This wiki will take no firm position on what the world needs. Instead, it present a variety of perspectives and invite readers to form their own opinions on what the world needs. 
 
 ### References:
 
