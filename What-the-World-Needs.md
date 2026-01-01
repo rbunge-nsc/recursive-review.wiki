@@ -2,7 +2,7 @@ This section is for "big picture" ideas in relation to the [Ikigai](https://gith
 
 ### References:
 
-The article below from Forbes refers to one of my thought partners, World Systems Solutions. (https://github.com/rbunge-nsc/recursive-review/wiki/Coping-with-Fear). The general theme is about AI and governance, and what it may take to avoid negative consequences from current trends in AI.
+The article below from Forbes refers to one of my thought partners, [World Systems Solutions] (https://github.com/rbunge-nsc/recursive-review/wiki/Coping-with-Fear). The general theme is about AI and governance, and what it may take to avoid negative consequences from current trends in AI.
 
 Whitelaw, G. (2026, January 1). The Real Race For AI And The Role Of Connected Leaders. Forbes. (https://www.forbes.com/sites/ginnywhitelaw/2026/01/01/the-real-race-for-ai-and-the-role-of-connected-leaders/)
 
