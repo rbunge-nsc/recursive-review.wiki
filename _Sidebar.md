@@ -26,4 +26,5 @@
     * [Promise Protocol for Graduated Response](Promise-Protocol-for-Graduated-Response)
     * [A Metatheory of Conflict Resolution](A-Metatheory-of-Conflict-Resolution)
 * [What the World Needs](What-the-World-Needs)
+* [What Can You Get Paid For?](What-Can-You-Get-Paid-For)
 
