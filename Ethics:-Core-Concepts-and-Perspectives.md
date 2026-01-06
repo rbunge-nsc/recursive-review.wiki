@@ -32,3 +32,5 @@ Discourse ethics is a relatively recent approach, most associated with the work 
 ### The Philosophy of this Wiki
 
 This resource generally supports discourse ethics. It assumes readers are reasonable actors, capable of communicating linguistically, quite possibly having differences of opinion, stemming from among other things, different life experiences. The resource does not assume readers will all agree on questions of virtue, duty, or social benefit for various IT security technologies and practices. With respect to IT security practices like red teaming and penetration testing, there are no "right" answers to questions of virtue or duty where the required hacking techniques are concerned - feel free to advance your own opinions on these matters. In forming development teams or workgroups, however, sufficient in-group discussion to arrive at ethical alignment is generally advisable. 
+
+**Note:** This article was originally developed for a secure software development course, hence the references to IT security, hacking, and red teaming. However, the general framework likewise applies to other questions such as the ethical deployment of AI. 
